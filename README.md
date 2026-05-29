@@ -37,6 +37,4 @@ Focused on the intersection of AI, web architecture, and accessibility. I specia
 - **Tools:** Git, GitHub Actions, Docker, Linux
 
 ---
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TharunRevinth&show_icons=true&theme=transparent" alt="Tharun's GitHub Stats" />
-</p>
+
