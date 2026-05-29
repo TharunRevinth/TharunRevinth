@@ -32,16 +32,11 @@ Focused on the intersection of AI, web architecture, and accessibility. I specia
 
 - **Languages:** JavaScript (ES6+), TypeScript, Python, C++ (Arduino/ESP32)
 - **Frontend:** React, Next.js, Vanilla JS, PWA, 3js (Visualizers)
-- **Backend/AI:** Node.js, Express, FastAPI, TensorFlow, LLM Integration (OpenRouter)
+- **Backend/AI:** Node.js, Express, FastAPI, TensorFlow, LLM Integration
 - **Hardware/IoT:** BLE (Web Bluetooth), ESP32, Sensor Interfacing
 - **Tools:** Git, GitHub Actions, Docker, Linux
 
 ---
-
-### Connect
-- [LinkedIn](https://www.linkedin.com/in/tharunrevinth/)
-- [Email](mailto:revinththarun@gmail.com)
-
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=TharunRevinth&show_icons=true&theme=transparent" alt="Tharun's GitHub Stats" />
 </p>
